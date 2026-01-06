@@ -1,0 +1,22 @@
+{
+  "name": "tradeoff-analyzer",
+  "version": "1.0.0",
+  "description": "A tool that compares options and explains trade-offs to help users make informed decisions",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "tradeoff": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "compare": "node src/cli.js compare"
+  },
+  "keywords": ["comparison", "trade-offs", "decision-making", "analysis"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.12"
+  }
+}
